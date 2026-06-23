@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Olive Tree Tattoo Studio — custom fine line tattoos in King's Lynn by Becca. Appointments only. Submit an enquiry to get started.">
+  <meta property="og:title" content="The Olive Tree Tattoo Studio — Custom Fine Line Tattoos · King's Lynn">
+  <meta property="og:description" content="Fine line and custom tattoo studio in King's Lynn, Norfolk. Every piece designed just for you by Becca. Appointments only.">
+  <meta property="og:type" content="website">
+  <!-- Website by [Your Name / Brand] -->
+  <title>The Olive Tree Tattoo Studio — Custom Fine Line Tattoos · King's Lynn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500@display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════
+       STICKY HEADER
+  ═══════════════════════════════════════════════════════ -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+
+      <a href="#hero" class="logo" aria-label="The Olive Tree Tattoo Studio — back to top">
+        <!-- Simple inline olive branch — 4 paths, not clipart -->
+        <svg width="18" height="22" viewBox="0 0 18 22" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="logo-icon">
+          <path d="M9 21 C7.5 15 4.5 10 5.5 4.5" stroke="#6b7c4a" stroke-width="1.2" stroke-linecap="round"/>
+          <path d="M5.5 4.5 C3.5 1 9.5 0 10.5 4.5" stroke="#6b7c4a" stroke-width="1.2" stroke-linecap="round"/>
+          <path d="M7.5 14 C5.5 12 9.5 10 9.5 14" stroke="#6b7c4a" stroke-width="1.2" stroke-linecap="round"/>
+          <path d="M6.5 8 C8.5 5.5 12 7.5 9.5 11" stroke="#6b7c4a" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text">The Olive Tree</span>
+      </a>
+
+      <!-- Desktop navigation -->
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#location">Location</a>
+      </nav>
+
+      <!-- Always-visible booking CTA -->
+      <a href="#enquiry" class="header-cta btn btn-primary">Book a Consultation</a>
+
+      <!-- Hamburger (mobile only, sits to the right of CTA) -->
+      <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-overlay">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- Mobile nav overlay -->
+  <div class="mobile-nav-overlay" id="mobile-nav-overlay" role="dialog" aria-label="Navigation menu" aria-modal="true">
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#portfolio" class="mobile-nav-link">Portfolio</a>
+      <a href="#how-it-works" class="mobile-nav-link">How It Works</a>
+      <a href="#testimonials" class="mobile-nav-link">Reviews</a>
+      <a href="#location" class="mobile-nav-link">Location</a>
+      <a href="#enquiry" class="mobile-nav-link mobile-nav-cta">Book a Consultation</a>
+    </nav>
+  </div>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════════════════
+         HERO SECTION
+
+         TO ADD A HERO PHOTO: In styles.css find ".hero {" and
+         replace the gradient background with:
+
+           background:
+             linear-gradient(to bottom, rgba(26,26,26,0.52) 0%, rgba(26,26,26,0.4) 100%),
+             url('../images/hero.jpg') center center / cover no-repeat;
+
+         Use a portrait-orientation photo from Becca's portfolio
+         for the best mobile crop. Ideal: 1600×2000px minimum.
+    ═══════════════════════════════════════════════════════ -->
+    <section class="hero" id="hero" aria-label="Hero — The Olive Tree Tattoo Studio">
+      <div class="hero-content">
+        <p class="hero-eyebrow">King's Lynn, Norfolk</p>
+        <h1 class="hero-headline">Custom Tattoos,<br>Beautifully Done.</h1>
+        <p class="hero-sub">Fine line and custom tattoo studio in King's Lynn —<br class="br-desk"> every piece designed just for you.</p>
+        <div class="hero-ctas">
+          <a href="#enquiry" class="btn btn-primary">Book a Consultation</a>
+          <a href="#portfolio" class="btn btn-outline">View Portfolio</a>
+        </div>
+        <div class="trust-strip" aria-label="Studio credentials">
+          <span>⭐ 5.0 Stars</span>
+          <span class="trust-sep" aria-hidden="true">·</span>
+          <span>26 Google Reviews</span>
+          <span class="trust-sep" aria-hidden="true">·</span>
+          <span>King's Lynn</span>
+          <span class="trust-sep" aria-hidden="true">·</span>
+          <span>Custom designs only — no walk-in flash</span>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════════════════
+         ABOUT BECCA
+    ═══════════════════════════════════════════════════════ -->
+    <section class="about section-pad" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+
+          <div class="about-photo">
+            <!--
+              REPLACE THIS PLACEHOLDER with a real photo:
+              <img src="images/becca-portrait.jpg"
+                   alt="Becca, fine line tattoo artist at The Olive Tree Studio in King's Lynn"
+                   width="600" height="800">
+              Ideal dimensions: portrait, at least 600×800px.
+            -->
+            <div class="photo-placeholder" aria-hidden="true">
+              <div class="photo-placeholder-inner">
+                <svg width="32" height="40" viewBox="0 0 32 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M16 38 C13 27 7 18 9 8" stroke="#b5a99a" stroke-width="1.8" stroke-linecap="round"/>
+                  <path d="M9 8 C6 2 17 0 18 8" stroke="#b5a99a" stroke-width="1.8" stroke-linecap="round"/>
+                  <path d="M13 25 C9 21 17 17 17 25" stroke="#b5a99a" stroke-width="1.8" stroke-linecap="round"/>
+                  <path d="M11 14 C15 9 21 13 17 19" stroke="#b5a99a" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+                <span>Photo: Becca at work</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-text">
+            <span class="section-label">About the Artist</span>
+            <h2 id="about-heading">About Becca</h2>
+            <p>Becca has been tattooing from The Olive Tree studio in King's Lynn, creating custom fine line designs that feel personal and last beautifully. Every piece starts with a consultation — she takes time to understand what you want, designs something unique, and makes the whole process feel relaxed and unhurried.</p>
+            <p>Whether it's your first tattoo or your seventh, she'll make sure you leave obsessed with it.</p>
+            <a href="#enquiry" class="btn btn-primary">Start an Enquiry</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"></div>
+
+
+    <!-- ═══════════════════════════════════════════════════════
+         PORTFOLIO GALLERY
+
+         REPLACE each .gallery-placeholder div with a real image:
+
+           <img src="images/tattoo-floral.jpg"
+                alt="Fine line floral tattoo by Becca, The Olive Tree Studio"
+                class="gallery-img"
+                loading="lazy">
+
+         Recommended: square crops (1:1), minimum 800×800px.
+         Keep each in the .gallery-item wrapper for hover effects.
+    ═══════════════════════════════════════════════════════ -->
+    <section class="portfolio section-pad" id="portfolio" aria-labelledby="portfolio-heading">
+      <div class="container">
+        <span class="section-label">Recent Work</span>
+        <h2 id="portfolio-heading">Recent Work</h2>
+        <p class="section-intro">All designs are custom. Reference images welcome at consultation.</p>
+
+        <div class="gallery-grid">
+          <!-- Replace each .gallery-placeholder with <img class="gallery-img" ...> -->
+          <div class="gallery-item">
+            <div class="gallery-placeholder"><span>[Photo: fine line floral]</span></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-placeholder"><span>[Photo: script lettering]</span></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-placeholder"><span>[Photo: botanical design]</span></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-placeholder"><span>[Photo: custom minimalist]</span></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-placeholder"><span>[Photo: spine piece]</span></div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-placeholder"><span>[Photo: custom consultation result]</span></div>
+          </div>
+        </div>
+
+        <p class="gallery-footer">
+          <!--
+            REPLACE @[handle] with Becca's Instagram username.
+            e.g. href="https://instagram.com/theolivetreetattoo"
+            and the link text: @theolivetreetattoo
+          -->
+          See more on Instagram
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="inline-link">
+            @[handle]<!-- UPDATE handle -->
+          </a>
+        </p>
+
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"></div>
+
+
+    <!-- ═══════════════════════════════════════════════════════
+         HOW IT WORKS — 3 STEPS
+    ═══════════════════════════════════════════════════════ -->
+    <section class="how-it-works section-pad" id="how-it-works" aria-labelledby="hiw-heading">
+      <div class="container">
+        <span class="section-label">The Process</span>
+        <h2 id="hiw-heading">How It Works</h2>
+
+        <div class="steps-grid">
+          <div class="step">
+            <span class="step-num" aria-hidden="true">01</span>
+            <h3>Submit an Enquiry</h3>
+            <p>Tell Becca about your idea, placement, and any reference images you have in mind.</p>
+          </div>
+          <div class="step-connector" aria-hidden="true"></div>
+          <div class="step">
+            <span class="step-num" aria-hidden="true">02</span>
+            <h3>Design Consultation</h3>
+            <p>Becca designs your piece and you'll review it before any ink touches skin.</p>
+          </div>
+          <div class="step-connector" aria-hidden="true"></div>
+          <div class="step">
+            <span class="step-num" aria-hidden="true">03</span>
+            <h3>Your Appointment</h3>
+            <p>Come in, relax, and leave with a tattoo you'll love forever.</p>
+          </div>
+        </div>
+
+        <div class="steps-cta">
+          <a href="#enquiry" class="btn btn-primary">Start Your Enquiry</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"></div>
+
+
+    <!-- ═══════════════════════════════════════════════════════
+         BOOKING / ENQUIRY FORM
+
+         FORMSPREE SETUP:
+         1. Sign up at formspree.io
+         2. Create a new form → copy the form ID
+         3. Replace YOUR_FORM_ID in the <form action> below
+            Final URL looks like: https://formspree.io/f/xabc1234
+         4. File uploads require Formspree PRO plan — upgrade
+            before going live if you want reference image uploads.
+         5. Set up email notifications in the Formspree dashboard.
+    ═══════════════════════════════════════════════════════ -->
+    <section class="enquiry section-pad" id="enquiry" aria-labelledby="enquiry-heading">
+      <div class="container container-narrow">
+        <span class="section-label">Get in Touch</span>
+        <h2 id="enquiry-heading">Start Your Enquiry</h2>
+        <p class="section-intro">Tell Becca about your idea — she'll be in touch within 48 hours to discuss your design.</p>
+
+        <form
+          class="enquiry-form"
+          id="enquiry-form"
+          action="https://formspree.io/f/YOUR_FORM_ID"
+          method="POST"
+          enctype="multipart/form-data"
+          novalidate
+        >
+          <!-- Formspree meta fields -->
+          <input type="hidden" name="_subject" value="New Tattoo Enquiry — The Olive Tree">
+          <!-- Honeypot spam trap -->
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="f-name">Full Name <span class="req" aria-hidden="true">*</span><span class="sr-only"> (required)</span></label>
+              <input type="text" id="f-name" name="name" required autocomplete="name" placeholder="Your full name" spellcheck="false">
+            </div>
+          </div>
+
+          <div class="form-row form-row-2col">
+            <div class="form-group">
+              <label for="f-email">Email Address <span class="req" aria-hidden="true">*</span><span class="sr-only"> (required)</span></label>
+              <input type="email" id="f-email" name="email" required autocomplete="email" placeholder="your@email.com" inputmode="email">
+            </div>
+            <div class="form-group">
+              <label for="f-phone">Mobile Number <span class="req" aria-hidden="true">*</span><span class="sr-only"> (required)</span></label>
+              <input type="tel" id="f-phone" name="phone" required autocomplete="tel" placeholder="07700 000 000" inputmode="tel">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="f-idea">Tattoo Idea / Description <span class="req" aria-hidden="true">*</span><span class="sr-only"> (required)</span></label>
+              <textarea id="f-idea" name="tattoo_idea" required rows="5" placeholder="e.g. fine line botanical wrap around forearm, about 10cm, something organic and flowing"></textarea>
+            </div>
+          </div>
+
+          <div class="form-row form-row-2col">
+            <div class="form-group">
+              <label for="f-placement">Placement on Body <span class="req" aria-hidden="true">*</span><span class="sr-only"> (required)</span></label>
+              <input type="text" id="f-placement" name="placement" required placeholder="e.g. inner wrist, upper arm, spine">
+            </div>
+            <div class="form-group">
+              <label for="f-size">Rough Size <span class="req" aria-hidden="true">*</span><span class="sr-only"> (required)</span></label>
+              <select id="f-size" name="size" required>
+                <option value="" disabled selected>Select a size…</option>
+                <option value="Tiny — under 3cm">Tiny — under 3cm</option>
+                <option value="Small — 3–6cm">Small — 3–6cm</option>
+                <option value="Medium — 6–12cm">Medium — 6–12cm</option>
+                <option value="Large — 12cm+">Large — 12cm+</option>
+                <option value="Not sure — happy to discuss">Not sure — happy to discuss</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row form-row-2col">
+            <div class="form-group">
+              <label for="f-first">Is this your first tattoo? <span class="req" aria-hidden="true">*</span><span class="sr-only"> (required)</span></label>
+              <select id="f-first" name="first_tattoo" required>
+                <option value="" disabled selected>Select…</option>
+                <option value="Yes">Yes</option>
+                <option value="No">No</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="f-source">How did you find us? <span class="req" aria-hidden="true">*</span><span class="sr-only"> (required)</span></label>
+              <select id="f-source" name="source" required>
+                <option value="" disabled selected>Select…</option>
+                <option value="Google">Google</option>
+                <option value="Instagram">Instagram</option>
+                <option value="Friend recommendation">Friend recommendation</option>
+                <option value="Walked past">Walked past</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="f-images">Upload any reference images <span class="field-opt">(optional)</span></label>
+              <!--
+                File uploads require Formspree PRO.
+                Accepts JPG and PNG, up to 5 files.
+                The visually-styled label below replaces the default input UI.
+              -->
+              <div class="file-upload-wrap">
+                <input
+                  type="file"
+                  id="f-images"
+                  name="reference_images"
+                  accept="image/jpeg,image/png"
+                  multiple
+                  class="file-input-hidden"
+                  aria-describedby="f-images-hint"
+                >
+                <label for="f-images" class="file-upload-label" id="file-upload-label-text">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M10 13V4M10 4L7 7M10 4L13 7" stroke="#6b7c4a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M3 14.5V15.5A1.5 1.5 0 004.5 17H15.5A1.5 1.5 0 0017 15.5V14.5" stroke="#6b7c4a" stroke-width="1.4" stroke-linecap="round"/>
+                  </svg>
+                  <span id="file-label-text">Choose files — JPG or PNG</span>
+                </label>
+              </div>
+              <p class="field-hint" id="f-images-hint">Optional · Up to 5 images · File uploads require Formspree Pro</p>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="f-notes">Any other notes <span class="field-opt">(optional)</span></label>
+              <textarea id="f-notes" name="notes" rows="3" placeholder="Anything else you'd like Becca to know…"></textarea>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+              Send Enquiry →
+            </button>
+          </div>
+
+          <!-- Inline success message — shown after successful Formspree submit -->
+          <div class="form-success" id="form-success" role="alert" aria-live="polite" hidden>
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="11" cy="11" r="9.25" stroke="#6b7c4a" stroke-width="1.5"/>
+              <path d="M7 11l3 3 5-5" stroke="#6b7c4a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Enquiry received ✓ — Becca will be in touch within 48 hours to discuss your design.</span>
+          </div>
+
+        </form>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"></div>
+
+
+    <!-- ═══════════════════════════════════════════════════════
+         TESTIMONIALS
+    ═══════════════════════════════════════════════════════ -->
+    <section class="testimonials section-pad" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <span class="section-label">Client Stories</span>
+        <h2 id="testimonials-heading">What Clients Say</h2>
+
+        <div class="testimonials-grid">
+
+          <article class="testimonial-card" aria-label="Review from Sophie R.">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              <p>"Becca put me completely at ease — I was very nervous as it was my biggest tattoo ever. She created the most beautiful custom design and I'm utterly obsessed. I would absolutely recommend The Olive Tree."</p>
+            </blockquote>
+            <cite>— Sophie R.</cite>
+          </article>
+
+          <article class="testimonial-card" aria-label="Review from Charlotte M.">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              <p>"My first ever tattoo with Becca. She was so patient and reassuring, took time to make sure I was 100% happy. The fine line result is absolutely perfect. Can't wait to go back."</p>
+            </blockquote>
+            <cite>— Charlotte M.</cite>
+          </article>
+
+          <article class="testimonial-card" aria-label="Review from Jess T.">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              <p>"All 7 of my tattoos are from Becca — I wouldn't consider going anywhere else. She is so talented, professional and kind. My 8-hour spine tattoo was completely comfortable."</p>
+            </blockquote>
+            <cite>— Jess T.</cite>
+          </article>
+
+        </div>
+
+        <p class="reviews-link-row">
+          <a href="https://www.google.com/search?q=The+Olive+Tree+Tattoo+Studio+Kings+Lynn" target="_blank" rel="noopener noreferrer" class="inline-link">
+            Read all 26 reviews on Google →
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"></div>
+
+
+    <!-- ═══════════════════════════════════════════════════════
+         IMPORTANT INFORMATION
+    ═══════════════════════════════════════════════════════ -->
+    <section class="info-section section-pad" id="info" aria-labelledby="info-heading">
+      <div class="container">
+        <span class="section-label">Good to Know</span>
+        <h2 id="info-heading">Important Information</h2>
+
+        <div class="info-grid">
+          <div class="info-card">
+            <span class="info-icon" aria-hidden="true">📅</span>
+            <h3>Appointments Only</h3>
+            <p>No walk-ins. All bookings are made by consultation only.</p>
+          </div>
+          <div class="info-card">
+            <span class="info-icon" aria-hidden="true">💰</span>
+            <h3>Deposits Required</h3>
+            <!-- CONFIRM deposit wording/amount with Becca before publishing -->
+            <p>A deposit secures your appointment date. Details confirmed at consultation.</p>
+          </div>
+          <div class="info-card">
+            <span class="info-icon" aria-hidden="true">🔞</span>
+            <h3>18+ Only</h3>
+            <p>Valid photo ID is required on the day of your appointment.</p>
+          </div>
+          <div class="info-card">
+            <span class="info-icon" aria-hidden="true">🩹</span>
+            <h3>Aftercare Advice</h3>
+            <p>Full aftercare instructions are provided at every appointment.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"></div>
+
+
+    <!-- ═══════════════════════════════════════════════════════
+         LOCATION + CONTACT
+
+         Google Maps embed below uses a simple address query.
+         For a more reliable embed (with your API key), replace
+         the iframe src with:
+         https://www.google.com/maps/embed/v1/place?key=YOUR_KEY&q=2+Paradise+Lane,+Kings+Lynn,+PE30+1DX
+    ═══════════════════════════════════════════════════════ -->
+    <section class="location section-pad" id="location" aria-labelledby="location-heading">
+      <div class="container">
+        <span class="section-label">Find Us</span>
+        <h2 id="location-heading">Location &amp; Contact</h2>
+
+        <div class="location-grid">
+
+          <div class="location-info">
+
+            <address class="studio-address">
+              <svg width="16" height="20" viewBox="0 0 16 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="addr-pin">
+                <path d="M8 1C5.24 1 3 3.24 3 6C3 10.5 8 19 8 19C8 19 13 10.5 13 6C13 3.24 10.76 1 8 1Z" stroke="#6b7c4a" stroke-width="1.3" fill="none"/>
+                <circle cx="8" cy="6" r="2" stroke="#6b7c4a" stroke-width="1.3" fill="none"/>
+              </svg>
+              <div>
+                <strong>The Olive Tree Tattoo Studio</strong><br>
+                2 Paradise Lane<br>
+                King's Lynn<br>
+                Norfolk, PE30 1DX
+              </div>
+            </address>
+
+            <div class="contact-row">
+              <p>Enquiries via the form above or Instagram.</p>
+              <!--
+                REPLACE the href and link text with Becca's Instagram:
+                href="https://instagram.com/theolivetreetattoo"
+                text: @theolivetreetattoo
+              -->
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="insta-link">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5.5" stroke="#6b7c4a" stroke-width="1.5"/>
+                  <circle cx="12" cy="12" r="4.5" stroke="#6b7c4a" stroke-width="1.5"/>
+                  <circle cx="17.5" cy="6.5" r="1" fill="#6b7c4a"/>
+                </svg>
+                @[handle] on Instagram<!-- UPDATE -->
+              </a>
+            </div>
+
+            <div class="hours-block">
+              <p class="hours-label">Opening Hours</p>
+              <!-- CONFIRM hours with Becca before publishing -->
+              <table class="hours-table" aria-label="Opening hours">
+                <tbody>
+                  <tr>
+                    <td>Tuesday – Saturday</td>
+                    <td>10am – 5pm</td>
+                  </tr>
+                  <tr>
+                    <td>Sunday – Monday</td>
+                    <td>Closed</td>
+                  </tr>
+                </tbody>
+              </table>
+              <p class="hours-note">Hours may vary — please enquire to confirm availability.</p>
+            </div>
+
+            <a href="#enquiry" class="btn btn-primary">Book a Consultation</a>
+
+          </div>
+
+          <div class="location-map">
+            <!--
+              Warm CSS filter applied via styles.css (.location-map iframe)
+              If the embed fails, consider using Google Maps Embed API with a key.
+            -->
+            <iframe
+              title="Map — The Olive Tree Tattoo Studio, 2 Paradise Lane, King's Lynn"
+              src="https://maps.google.com/maps?q=2+Paradise+Lane,+Kings+Lynn,+Norfolk,+PE30+1DX,+UK&output=embed&z=16"
+              width="100%"
+              height="420"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ═══════════════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+
+      <div class="footer-brand">
+        <svg width="14" height="17" viewBox="0 0 18 22" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M9 21 C7.5 15 4.5 10 5.5 4.5" stroke="#6b7c4a" stroke-width="1.2" stroke-linecap="round"/>
+          <path d="M5.5 4.5 C3.5 1 9.5 0 10.5 4.5" stroke="#6b7c4a" stroke-width="1.2" stroke-linecap="round"/>
+          <path d="M7.5 14 C5.5 12 9.5 10 9.5 14" stroke="#6b7c4a" stroke-width="1.2" stroke-linecap="round"/>
+          <path d="M6.5 8 C8.5 5.5 12 7.5 9.5 11" stroke="#6b7c4a" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+        <span>The Olive Tree Tattoo Studio · King's Lynn, Norfolk</span>
+      </div>
+
+      <div class="footer-links">
+        <span>Enquiries: via form above</span>
+        <span class="foot-sep" aria-hidden="true">·</span>
+        <!--
+          REPLACE the href and text with Becca's Instagram:
+          href="https://instagram.com/theolivetreetattoo"
+          text: @theolivetreetattoo
+        -->
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">@[handle]<!-- UPDATE --></a>
+      </div>
+
+      <div class="footer-legal">
+        <span>© 2026 The Olive Tree Tattoo Studio</span>
+        <span class="foot-sep" aria-hidden="true">·</span>
+        <!-- REPLACE [Your Name/Brand] — non-negotiable credit line -->
+        <span>Website by [Your Name/Brand]</span>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
